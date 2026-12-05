@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-05T20:09:34Z",
+ "generado": "2026-12-05T20:10:41Z",
+ "grupos": [
+  "candidatos",
+  "proximos",
+  "h2h",
+  "tablas",
+  "partidos",
+  "logos",
+  "escudos",
+  "equipos",
+  "entrenamiento",
+  "base"
+ ],
+ "archivos": {
+  "pagina/candidatos.json": {
+   "sha": "8f8370cf57b6d7ea6c52de3bfe3bee8bd7847179",
+   "bytes": 614425
+  },
+  "pagina/proximos.json": {
+   "sha": "2726eee5436f393e1bca096700b0014bec59df69",
+   "bytes": 523096
+  },
+  "pagina/h2h.json": {
+   "sha": "d5b65b3caff3783956887459ff4939574b9974bc",
+   "bytes": 189364
+  },
+  "pagina/tablas.json": {
+   "sha": "17f147dfc690897a2aac4720d81669fafed1bf16",
+   "bytes": 133516
+  },
+  "pagina/partidos.json": {
+   "sha": "b604d91e986cda0555b50ee1eccdae98bb83df04",
+   "bytes": 187595
+  },
+  "pagina/logos.json": {
+   "sha": "dc36c07ded25a09f2ce129ba1251ac289519d976",
+   "bytes": 161149
+  },
+  "pagina/escudos.json": {
+   "sha": "c0886bdaea34b8acc323e7242ac26a803645d699",
+   "bytes": 2037346
+  },
+  "pagina/equipos.json": {
+   "sha": "874a368510d1f54ac1a25bef3470ea7e10d76fd6",
+   "bytes": 47798
+  },
+  "pagina/entrenamiento.json": {
+   "sha": "d0f153582baa9f27a342446f62fefb9ddfd7120b",
+   "bytes": 108710
+  },
+  "pagina/base.json": {
+   "sha": "1725d7630c6511ea5d1d782c60430e6fb65cec70",
+   "bytes": 10906
+  }
+ }
+}
